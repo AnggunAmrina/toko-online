@@ -1,0 +1,126 @@
+User (pembeli)
+
+Halaman depan → pilih produk
+
+Masuk keranjang → checkout → wajib daftar/login
+
+👉 Admin
+
+Halaman pengelolaan produk, user, dan pesanan
+
+👉 Teknologi: PHP + MySQL (backend), Bootstrap (frontend UI), gambar di C:\xampp\htdocs\img
+
+Berikut saya buatkan desain struktur folder, wireframe, dan gambaran halaman:
+
+📁 Struktur Folder
+C:\xampp\htdocs\toko-online
+│── index.php           (halaman utama / depan user)
+│── register.php        (form pendaftaran user)
+│── login.php           (form login user)
+│── cart.php            (halaman keranjang belanja)
+│── checkout.php        (halaman checkout)
+│── admin\
+│    │── index.php      (dashboard admin)
+│    │── products.php   (kelola produk)
+│    │── orders.php     (kelola pesanan)
+│    │── users.php      (kelola user)
+│── assets\
+│    │── css\           (custom css jika ada)
+│    │── js\            (javascript tambahan)
+│── img\                (gambar produk: kg1.jpg, kg2.jpg, dst)
+
+🎨 Desain Tampilan
+1. Halaman Depan (index.php)
+
+Navbar:
+
+Logo toko
+
+Menu → Home, Produk, Keranjang, Login/Register
+
+Hero section: Banner promosi toko
+
+Grid Produk (Bootstrap Card):
+
+Gambar produk (img/kg1.jpg dst)
+
+Nama produk
+
+Harga
+
+Tombol Tambah ke Keranjang
+
+Footer: kontak & sosial media
+
+📌 Contoh Layout Bootstrap (wireframe):
+
+-----------------------------------------------------
+| LOGO | Home | Produk | Keranjang | Login/Register |
+-----------------------------------------------------
+|     [ Banner Promo / Carousel Gambar ]            |
+-----------------------------------------------------
+|   [Card Produk 1]  [Card Produk 2]  [Card Produk 3]
+|   [Card Produk 4]  [Card Produk 5]                |
+-----------------------------------------------------
+|            © 2025 Toko Online - Contact Us        |
+-----------------------------------------------------
+
+2. Halaman Keranjang (cart.php)
+
+Daftar produk yang dipilih
+
+Gambar kecil, nama, jumlah, harga, subtotal
+
+Tombol update jumlah
+
+Tombol Checkout
+
+3. Halaman Checkout (checkout.php)
+
+Ringkasan pesanan (produk + total harga)
+
+Form alamat pengiriman + metode pembayaran
+
+Jika user belum login → redirect ke halaman Register/Login
+
+4. Form Pendaftaran User (register.php)
+
+Input: Nama, Email, Password, Alamat, Nomor HP
+
+Tombol Daftar
+
+Link → sudah punya akun? Login
+
+5. Login User (login.php)
+
+Input: Email + Password
+
+Tombol Login
+
+6. Halaman Admin
+
+📌 Admin panel ada di folder /admin
+
+a. Dashboard (admin/index.php)
+
+Ringkasan: jumlah produk, jumlah user, jumlah pesanan
+
+b. Kelola Produk (admin/products.php)
+
+Tabel daftar produk
+
+Form tambah produk: nama, harga, upload gambar (ke img/)
+
+c. Kelola User (admin/users.php)
+
+Tabel daftar user yang sudah daftar
+
+d. Kelola Pesanan (admin/orders.php)
+
+Tabel pesanan: user, produk, jumlah, status (pending, diproses, selesai)
+
+📷 Desain Produk (contoh untuk Bootstrap Card)
+[ IMG kg1.jpg ]
+Nama Produk
+Harga: Rp xx.xxx
+[ Tambah ke Keranjang ]
